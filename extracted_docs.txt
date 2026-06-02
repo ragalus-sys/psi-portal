@@ -1,0 +1,624 @@
+
+============================================================
+FILE: PSI PORTAL Documentation.docx
+============================================================
+
+PSI PORTAL
+Kompleksowa dokumentacja projektu
+Wersja dokumentu
+1.0
+Data
+30.05.2026
+1. STRESZCZENIE PROJEKTU
+PSI PORTAL to nowoczesna platforma społecznościowo-ogłoszeniowa dla właścicieli i hodowców psów.
+Głównym celem platformy jest umożliwienie właścicielom psów:
+tworzenia profili swoich zwierząt,
+wyszukiwania odpowiednich partnerów hodowlanych,
+umawiania kryć,
+budowania społeczności hodowców,
+wymiany doświadczeń,
+publikowania opinii,
+prowadzenia dokumentacji hodowlanej.
+Portal ma być najbardziej zaawansowaną platformą hodowlaną dla psów w Polsce, a docelowo również w Europie.
+2. GŁÓWNY PROBLEM RYNKOWY
+Obecnie właściciele psów korzystają z:
+grup Facebook,
+forów internetowych,
+ogłoszeń OLX,
+portali kynologicznych.
+Problemy:
+brak centralnej bazy psów,
+trudność w znalezieniu odpowiedniego partnera,
+brak weryfikacji informacji,
+brak systemu ocen hodowców,
+brak historii kryć,
+brak zaawansowanych filtrów.
+PSI PORTAL ma rozwiązać wszystkie te problemy.
+3. GRUPY DOCELOWE
+Główne
+Hodowcy psów rasowych
+Potrzeby:
+znalezienie reproduktora,
+promocja hodowli,
+prezentacja osiągnięć.
+Właściciele reproduktorów
+Potrzeby:
+prezentacja psa,
+pozyskiwanie zgłoszeń.
+Właściciele suk hodowlanych
+Potrzeby:
+wyszukiwanie partnerów,
+analiza pochodzenia.
+Dodatkowe
+miłośnicy psów,
+trenerzy,
+behawioryści,
+weterynarze,
+groomerzy,
+organizatorzy wystaw.
+4. MODEL DZIAŁANIA
+Każdy użytkownik:
+zakłada konto,
+tworzy profil psa,
+dodaje zdjęcia,
+dodaje dokumenty,
+określa status hodowlany,
+może publikować ogłoszenia.
+5. PROFILE PSÓW
+Każdy pies posiada:
+Dane podstawowe
+imię
+przydomek hodowlany
+rasa
+płeć
+data urodzenia
+kraj
+miasto
+Dane hodowlane
+numer rodowodu
+organizacja kynologiczna
+linia hodowlana
+pochodzenie
+Parametry
+wzrost
+waga
+umaszczenie
+grupa FCI
+Zdrowie
+badania HD
+badania ED
+badania genetyczne
+certyfikaty zdrowotne
+Osiągnięcia
+wystawy
+championaty
+zawody sportowe
+Multimedia
+zdjęcia
+galerie
+filmy
+6. SYSTEM PSICH RANDek
+Najważniejszy moduł platformy.
+Użytkownik może:
+oznaczyć psa jako dostępnego do krycia,
+określić warunki krycia,
+ustawić lokalizację,
+określić zasięg.
+System dobiera partnerów na podstawie:
+rasy,
+wieku,
+płci,
+lokalizacji,
+badań zdrowotnych,
+zgodności hodowlanej.
+7. MODUŁ AI
+AI jest kluczowym elementem projektu.
+Funkcje
+Inteligentne dopasowanie
+AI analizuje:
+rasę,
+pochodzenie,
+cechy,
+zdrowie,
+lokalizację.
+Następnie proponuje najlepszych partnerów.
+Analiza rodowodów
+AI:
+analizuje pokrewieństwo,
+wykrywa ryzyko chowu wsobnego,
+sugeruje bezpieczne połączenia.
+Asystent hodowcy
+Chat AI odpowiada na pytania dotyczące:
+hodowli,
+żywienia,
+zdrowia,
+wystaw.
+Generowanie opisów
+AI automatycznie tworzy:
+opisy psów,
+ogłoszenia,
+posty społecznościowe.
+8. SPOŁECZNOŚĆ
+Użytkownicy mogą:
+publikować posty,
+komentować,
+oceniać hodowle,
+obserwować profile.
+Funkcje podobne do:
+Facebook,
+LinkedIn,
+Instagram.
+9. SYSTEM OPINII
+Każdy użytkownik może wystawiać opinie.
+Oceny obejmują:
+wiarygodność,
+komunikację,
+warunki hodowlane,
+zgodność z opisem.
+10. OGŁOSZENIA
+Kategorie:
+reproduktory,
+suki hodowlane,
+szczenięta,
+adopcje,
+akcesoria.
+11. MAPA HODOWCÓW
+Interaktywna mapa.
+Funkcje:
+wyszukiwanie hodowli,
+wyszukiwanie reproduktorów,
+filtrowanie ras.
+Technologia:
+Google Maps API.
+12. MONETYZACJA
+Freemium
+Darmowe konto:
+podstawowy profil.
+Premium:
+większa widoczność,
+wyróżnione ogłoszenia,
+zaawansowane statystyki.
+Reklamy
+karma,
+weterynarze,
+akcesoria.
+Subskrypcje
+Plany:
+Basic
+Pro
+Breeder Pro
+Opłaty za ogłoszenia
+Wyróżnienia:
+TOP
+Premium
+Sponsorowane
+13. ANALIZA KONKURENCJI
+Główni konkurenci
+Polska:
+Psy.pl
+Dogomania
+ZKwP
+Międzynarodowi:
+Breeders.net
+Champdogs
+PuppyFinder
+Przewaga PSI PORTAL:
+AI Matching
+analiza rodowodów
+społeczność
+profile psów
+system ocen
+14. TECHNOLOGIA
+Frontend
+Next.js
+React
+TypeScript
+TailwindCSS
+Shadcn UI
+Backend
+Supabase
+lub
+NestJS
+PostgreSQL
+Autoryzacja
+Supabase Auth
+Google Login
+Facebook Login
+Apple Login
+AI
+OpenAI GPT
+Claude
+Gemini
+OpenRouter
+Wyszukiwanie
+Algolia
+lub
+Meilisearch
+Hosting
+Vercel
+lub
+Cloudflare
+15. ARCHITEKTURA BAZY DANYCH
+Tabela users
+id
+name
+email
+avatar
+Tabela dogs
+id
+owner_id
+breed
+sex
+birth_date
+pedigree_number
+Tabela dog_photos
+id
+dog_id
+image_url
+Tabela matings
+id
+male_dog
+female_dog
+status
+Tabela messages
+id
+sender
+receiver
+Tabela reviews
+id
+author
+target
+rating
+Tabela posts
+id
+author
+content
+Tabela advertisements
+id
+owner
+title
+16. SEO
+Portal musi być zoptymalizowany pod:
+hodowla psów
+reproduktor
+krycie psa
+szczeniaki
+rasa psa
+Każdy profil psa:
+osobny URL,
+schema.org,
+OpenGraph.
+17. ROADMAP
+ETAP 1 – MVP
+Czas:
+2-3 miesiące
+Funkcje:
+logowanie
+profile psów
+wyszukiwarka
+ogłoszenia
+wiadomości
+ETAP 2
+Czas:
+1-2 miesiące
+Funkcje:
+społeczność
+opinie
+mapa hodowców
+ETAP 3
+Czas:
+2 miesiące
+Funkcje:
+AI Matching
+analiza rodowodów
+rekomendacje AI
+ETAP 4
+Czas:
+2 miesiące
+Funkcje:
+aplikacja mobilna
+płatności
+premium
+18. PROMPT DLA GOOGLE ANTIGRAVITY
+Budujesz nowoczesny portal SaaS o nazwie PSI PORTAL przeznaczony dla hodowców i właścicieli psów. System ma umożliwiać zakładanie kont użytkowników, tworzenie profili psów, publikowanie ogłoszeń hodowlanych, wyszukiwanie partnerów do krycia, komunikację między użytkownikami oraz wykorzystanie AI do dopasowywania psów na podstawie rasy, zdrowia, pochodzenia i lokalizacji. Projekt ma zostać wykonany w Next.js, TypeScript, TailwindCSS, Supabase i PostgreSQL. Interfejs ma być nowoczesny, szybki, responsywny oraz gotowy do skalowania na rynek europejski. AI ma wspierać analizę rodowodów, ocenę zgodności hodowlanej oraz generowanie opisów i rekomendacji.
+
+============================================================
+FILE: PSI PORTAL v2.0.docx
+============================================================
+
+PSI PORTAL v2.0
+Product Requirements Document (PRD) + Architektura Systemu
+Wersja: 2.0 Data: 30.05.2026
+1. WIZJA PRODUKTU
+PSI PORTAL ma stać się największą platformą hodowlaną dla psów w Europie.
+Portal ma łączyć:
+marketplace hodowlany,
+serwis społecznościowy,
+system matchmakingu reprodukcyjnego,
+bazę wiedzy,
+narzędzia AI dla hodowców,
+system zarządzania hodowlą.
+Docelowo użytkownik powinien być w stanie prowadzić całą hodowlę z poziomu jednego systemu.
+2. CELE BIZNESOWE
+Cele 12-miesięczne
+Użytkownicy
+10 000 zarejestrowanych użytkowników
+25 000 profili psów
+2 000 aktywnych hodowli
+Monetyzacja
+MRR:
+20 000 - 50 000 PLN
+Źródła:
+Premium
+Ogłoszenia
+Reklama
+Partnerzy
+3. PERSONY
+Profesjonalny hodowca
+Posiada:
+5–50 psów
+aktywną hodowlę
+Potrzeby:
+zarządzanie hodowlą
+krycia
+rodowody
+promocja
+Właściciel reproduktora
+Potrzeby:
+prezentacja psa
+pozyskiwanie zgłoszeń
+Właściciel suki
+Potrzeby:
+znalezienie partnera
+analiza zgodności
+Miłośnik psów
+Potrzeby:
+społeczność
+wiedza
+obserwowanie hodowli
+4. MODUŁY SYSTEMU
+Moduł użytkowników
+Funkcje:
+rejestracja
+logowanie
+reset hasła
+profile
+ustawienia
+Moduł psów
+Funkcje:
+tworzenie profilu
+galerie
+osiągnięcia
+zdrowie
+dokumenty
+Moduł hodowli
+Funkcje:
+profil hodowli
+opis
+historia
+certyfikaty
+psy hodowlane
+Moduł randek hodowlanych
+Funkcje:
+publikacja oferty
+wyszukiwanie
+dopasowania AI
+kontakt
+Moduł społeczności
+Funkcje:
+posty
+komentarze
+polubienia
+obserwowanie
+Moduł wiadomości
+Funkcje:
+czat prywatny
+zdjęcia
+dokumenty
+Moduł AI
+Funkcje:
+rekomendacje
+analiza zdrowia
+analiza rodowodów
+chatbot
+Moduł płatności
+Obsługa:
+Stripe
+PayU
+Przelewy24
+5. STRUKTURA EKRANÓW
+Strona główna
+Sekcje:
+Hero
+Wyszukiwarka
+Najnowsze psy
+Najnowsze ogłoszenia
+Opinie
+Blog
+Dashboard użytkownika
+Zakładki:
+Moje psy
+Wiadomości
+Ogłoszenia
+Statystyki
+Ustawienia
+Profil psa
+Zakładki:
+Informacje
+Zdjęcia
+Rodowód
+Zdrowie
+Osiągnięcia
+Krycia
+Profil hodowli
+Zakładki:
+O nas
+Psy
+Opinie
+Ogłoszenia
+6. ROLE SYSTEMOWE
+Gość
+Może:
+przeglądać profile
+wyszukiwać
+Użytkownik
+Może:
+dodawać psy
+publikować posty
+Hodowca Premium
+Może:
+wyróżniać profile
+publikować więcej ogłoszeń
+Moderator
+Może:
+usuwać treści
+blokować użytkowników
+Administrator
+Pełny dostęp.
+7. ARCHITEKTURA SUPABASE
+Authentication
+Supabase Auth
+Logowanie:
+Email
+Google
+Facebook
+Apple
+Storage
+Buckety:
+avatars
+dog-images
+dog-videos
+pedigrees
+health-documents
+community-media
+Realtime
+Obsługa:
+czatu
+powiadomień
+8. MODEL BAZY DANYCH
+users
+id email name avatar created_at
+breeder_profiles
+id user_id name description country city
+dogs
+id owner_id breeder_id name breed sex birth_date color
+dog_health
+id dog_id test_name result date
+dog_titles
+id dog_id title event
+dog_photos
+id dog_id url
+dog_videos
+id dog_id url
+matings
+id male_id female_id status
+mating_requests
+id sender_id receiver_id dog_id
+advertisements
+id owner_id type title
+messages
+id conversation_id sender_id
+conversations
+id user1 user2
+posts
+id author_id content
+comments
+id post_id author_id
+likes
+id user_id post_id
+reviews
+id reviewer_id target_id rating
+notifications
+id user_id type is_read
+subscriptions
+id user_id plan
+invoices
+id user_id amount
+9. SYSTEM AI
+AI MATCHING ENGINE
+Ocena zgodności:
+0–100
+Parametry:
+rasa
+wiek
+zdrowie
+genetyka
+lokalizacja
+AI PEDIGREE ENGINE
+Analizuje:
+rodowody
+pokrewieństwo
+inbreeding coefficient
+AI CONTENT GENERATOR
+Tworzy:
+opisy psów
+posty
+ogłoszenia
+AI CHAT ASSISTANT
+Odpowiada na pytania dotyczące:
+hodowli
+żywienia
+zdrowia
+10. API
+REST API
+/api/users
+/api/dogs
+/api/matings
+/api/posts
+/api/reviews
+/api/messages
+11. SEO
+Każdy pies:
+/dog/labrador-rex-123
+Każda hodowla:
+/kennel/golden-star
+Każde ogłoszenie:
+/ad/reproduktor-golden-retriever
+12. SYSTEM PREMIUM
+Basic
+0 PLN
+Premium
+29 PLN/mies.
+Funkcje:
+wyróżnienia
+większa widoczność
+Breeder Pro
+79 PLN/mies.
+Funkcje:
+AI Matching
+zaawansowane statystyki
+więcej ogłoszeń
+13. USER STORIES
+Rejestracja
+Jako użytkownik chcę założyć konto, aby korzystać z portalu.
+Dodawanie psa
+Jako właściciel chcę dodać psa, aby prezentować go innym.
+Szukanie partnera
+Jako właściciel suki chcę znaleźć reproduktora spełniającego określone wymagania.
+Kontakt
+Jako użytkownik chcę wysłać wiadomość do właściciela psa.
+Opinia
+Jako użytkownik chcę ocenić hodowlę po współpracy.
+14. KOLEJNOŚĆ IMPLEMENTACJI
+FAZA 1
+Auth
+Dashboard
+Profile psów
+Profile hodowli
+FAZA 2
+Wyszukiwarka
+Ogłoszenia
+Wiadomości
+FAZA 3
+Społeczność
+Opinie
+Powiadomienia
+FAZA 4
+AI Matching
+Analiza rodowodów
+FAZA 5
+Premium
+Płatności
+Reklamy
+15. MASTER PROMPT DLA ANTIGRAVITY
+Jesteś zespołem senior developerów, UX designerów, architektów systemowych i ekspertów AI. Budujesz kompletny portal SaaS o nazwie PSI PORTAL. Portal ma umożliwiać właścicielom i hodowcom psów tworzenie profili zwierząt, prowadzenie hodowli, publikowanie ogłoszeń hodowlanych, wyszukiwanie partnerów do krycia, komunikację oraz wykorzystanie sztucznej inteligencji do dopasowania reproduktorów i analizy rodowodów. Wykorzystaj Next.js 15, React, TypeScript, TailwindCSS, Shadcn UI, Supabase, PostgreSQL, Stripe oraz OpenAI API. Zadbaj o nowoczesny design, pełną responsywność, SEO, bezpieczeństwo, skalowalność i możliwość obsługi rynku europejskiego.

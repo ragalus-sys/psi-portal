@@ -1,0 +1,12 @@
+.env
+.env.local
+.env.*.local
+.next/
+node_modules/
+nul
+dev-*.err.log
+dev-*.out.log
+dev-errors.txt
+dev-output.log
+*.tsbuildinfo
+next-env.d.ts
